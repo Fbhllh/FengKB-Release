@@ -1,4 +1,3 @@
-# FengKB
 <h1 align="center">📖 FengKB</h1>
 
 <p align="center">
