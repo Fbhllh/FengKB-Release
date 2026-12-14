@@ -35,9 +35,9 @@
 | 项目 | 支持情况 |
 | :--- | :--- |
 | 目标应用 | 拷贝漫画 |
-| 目标应用包名 | `待补充` |
+| 目标应用包名 | `com.copymanga.app` |
 | 模块包名 | `io.github.fbhllh.fengkb` |
-| Hook 框架 | LSPosed / LSPatch |
+| Hook 框架 | LSPosed |
 | Xposed API | 101–102 |
 | 最低 Android 版本 | Android 8.0（API 26） |
 
@@ -54,7 +54,7 @@
 ### 安装与启用
 
 1. 下载并安装 FengKB APK。
-2. 确保设备已配置 LSPosed 或兼容的 LSPatch 运行环境。
+2. 确保设备已配置 LSPosed 运行环境。
 3. 在管理器中启用 FengKB 模块。
 4. 将拷贝漫画添加到模块作用域。
 5. 重新启动拷贝漫画，使模块配置生效。
